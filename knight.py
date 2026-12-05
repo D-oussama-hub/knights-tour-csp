@@ -22,11 +22,11 @@ class Knight:
         # Position actuelle = dernière case de la liste
         x, y = self.assignment[-1]
 
-        liste = []
+        moves = []
         for dx, dy in SAUTS:
             nouvelle_case = (x + dx, y + dy)
-            liste.append(nouvelle_case)
-        return liste
+            moves.append(nouvelle_case)
+        return moves
 
     def consistent(self, move):
         x, y = move
@@ -45,7 +45,7 @@ class Knight:
         return True
 
     def addMove(self, move):
-        self.assignment.append(move)
+        self.assignment.append(move)  # 
 
     def removeMove(self):
         self.assignment.pop()
