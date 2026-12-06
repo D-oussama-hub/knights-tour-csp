@@ -1,5 +1,4 @@
-from knight import TAILLE
-
+from knight import TAILLE, SAUTS
 TOTAL = TAILLE * TAILLE   # 64 pour un échiquier 8x8 (25 si TAILLE = 5)
 
 
