@@ -1,4 +1,4 @@
-TAILLE = 8   # taille de l'échiquier (8 x 8)
+TAILLE = 5   # taille de l'échiquier (5 x 5)
 
 # Les 8 sauts du cavalier : (changement en x, changement en y)
 SAUTS = [
@@ -19,7 +19,7 @@ class Knight:
         self.assignment = [(0, 0)]
 
     def possibleMoves(self):
-        # Position actuelle = dernière case de la liste
+
         x, y = self.assignment[-1]
 
         moves = []
@@ -41,11 +41,11 @@ class Knight:
         if move in self.assignment:
             return False
 
-        # Sinon, le coup est valide
+       
         return True
 
     def addMove(self, move):
-        self.assignment.append(move)  # 
+        self.assignment.append(move)  
 
     def removeMove(self):
         self.assignment.pop()

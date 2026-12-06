@@ -1,4 +1,4 @@
-from knight import TAILLE
+from knight import TAILLE, SAUTS
 
 TOTAL = TAILLE * TAILLE   # 64 pour un échiquier 8x8 (25 si TAILLE = 5)
 
@@ -25,7 +25,7 @@ def backtracking(knight, events, stats):
             # Impasse : je recule
             knight.removeMove()
             events.append(("remove", move))
-            stats["retours"] += 1
+            stats["retours"] += 1  # compte le nombre de retours en arrière 
 
     # Aucun saut n'a marché depuis cette case
     return None
